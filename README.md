@@ -1,16 +1,40 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Riccardo 👋</h1>
 
-<!--
-**Riccardo1451/Riccardo1451** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>AI Engineer · Computer Vision · Generative AI · LLM Integration</b><br>
+  MSc Artificial Intelligence student @ Firenze 🇮🇹
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/riccardo-fantechi-55639134b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Riccardo%20Fantechi-0077B5?style=flat&logo=linkedin"/>
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 About me
+
+- 🎓 BSc in Computer Engineering · MSc in Artificial Intelligence (in progress)
+- 👁️ Mainly working on **Computer Vision** and **Generative AI** projects
+- 🤖 Currently learning how to deploy and integrate **LLMs in enterprise environments**
+- 💼 Open to collaborations and opportunities
+
+---
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,git,linux,vscode,docker" />
+</p>
+
+**Libraries:** NumPy · Pandas · scikit-learn · HuggingFace · LangChain · Matplotlib · OpenCV
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Riccardo1451&show_icons=true&theme=default&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riccardo1451&layout=compact&theme=default&hide_border=true" height="150"/>
+</p>
