@@ -25,7 +25,7 @@
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,git,linux,vscode,docker" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,git,linux,vscode" />
 </p>
 
 **Libraries:** NumPy · Pandas · scikit-learn · HuggingFace · LangChain · Matplotlib · OpenCV
@@ -35,6 +35,6 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Riccardo1451&show_icons=true&theme=default&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riccardo1451&layout=compact&theme=default&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Riccardo1451&show_icons=true&theme=default&hide_border=true&cache_seconds=1800" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riccardo1451&layout=compact&theme=default&hide_border=true&cache_seconds=1800" height="150"/>
 </p>
