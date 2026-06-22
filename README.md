@@ -13,16 +13,16 @@
 
 ---
 
-### 🧠 About me
+### About me
 
-- 🎓 BSc in Computer Engineering · MSc in Artificial Intelligence (in progress)
-- 👁️ Mainly working on **Computer Vision** and **Generative AI** projects
-- 🤖 Currently learning how to deploy and integrate **LLMs in enterprise environments**
-- 💼 Open to collaborations and opportunities
+-  BSc in Computer Engineering · MSc in Artificial Intelligence (in progress)
+-  Mainly working on **Computer Vision** and **Generative AI** projects
+-  Currently learning how to deploy and integrate **LLMs in enterprise environments**
+-  Open to collaborations and opportunities
 
 ---
 
-### 🛠️ Tech stack
+###  Tech stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,git,linux,vscode" />
